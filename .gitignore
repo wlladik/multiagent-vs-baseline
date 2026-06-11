@@ -1,0 +1,35 @@
+# Віртуальне середовище
+.venv/
+venv/
+env/
+ENV/
+
+# Python кеш
+__pycache__/
+*.py[cod]
+*$py.class
+
+# База даних (зазвичай краще не комітити дані користувача)
+*.db
+*.sqlite
+*.sqlite3
+
+# Файли середовища та секрети
+.env
+.env.local
+.env.*.local
+.secret
+
+# IDE та редактори
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Логи та LangSmith/LangGraph дані
+*.log
+.langsmith/
+.cache/
+
+# Streamlit/UI залишки
+.streamlit/
